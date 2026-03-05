@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF6FF"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/notification_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/rounded_card"
+        android:layout_marginBottom="16dp"
+        android:layout_alignParentTop="true">
+
+        <TextView
+            android:id="@+id/tv_notification"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Time to take your medication!"
+            android:textSize="16sp"
+            android:textColor="#000000"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btn_take_medication"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Take It"
+                android:backgroundTint="#007AFF"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btn_remind_me_later"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Remind Me Later"
+                android:backgroundTint="#DDDDDD"
+                android:textColor="#000000" />
+
+            <ImageButton
+                android:id="@+id/btn_voice_confirmation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_microphone"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Voice Confirmation"
+                android:layout_marginStart="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/second_notification_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/rounded_card"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"
+        android:layout_below="@id/notification_banner">
+
+    <TextView
+        android:id="@+id/tv_second_notification"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="You forgot to have breakfast"
+        android:textSize="16sp"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:layout_gravity="center" />
+</LinearLayout>
+
+<TextView
+android:id="@+id/tv_home_header"
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:text="Home"
+android:textSize="28sp"
+android:textStyle="bold"
+android:layout_below="@id/second_notification_banner"
+android:layout_centerHorizontal="true"
+android:textColor="#000000"
+android:layout_marginBottom="24dp" />
+
+<LinearLayout
+android:id="@+id/home_card"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:orientation="vertical"
+android:padding="16dp"
+android:layout_below="@id/tv_home_header"
+android:background="@drawable/rounded_card"
+android:layout_marginBottom="32dp">
+
+<Button
+    android:id="@+id/btn_track_location"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Track Location"
+    android:backgroundTint="#FFFFFF"
+    android:textColor="#000000"
+    android:layout_marginBottom="8dp" />
+
+<Button
+    android:id="@+id/btn_daily_schedule"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Daily Schedule"
+    android:backgroundTint="#FFFFFF"
+    android:textColor="#000000"
+    android:layout_marginBottom="8dp" />
+
+<Button
+    android:id="@+id/btn_videocall_caregiver"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Video Call Caregiver"
+    android:backgroundTint="#FFFFFF"
+    android:textColor="#000000"
+    android:layout_marginBottom="8dp" />
+
+<Button
+    android:id="@+id/btn_voice_search"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Voice Search"
+    android:backgroundTint="#FFFFFF"
+    android:textColor="#000000"
+    android:layout_marginBottom="8dp" />
+
+<Button
+    android:id="@+id/btn_emergency_call"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Emergency Call"
+    android:backgroundTint="#FF3B30"
+    android:textColor="#FFFFFF"
+    android:elevation="4dp" />
+</LinearLayout>
+    </RelativeLayout>
+
